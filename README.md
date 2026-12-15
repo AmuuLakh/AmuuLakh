@@ -16,7 +16,7 @@
 
 ## ✨ About Me
 
-- 🔭 Currently working on **[Cuisine-Allergo](https://github.com/AmuuLakh/Cuisine-Allergo.git) & [CodeEval](https://github.com/AmuuLakh/CodeEval.git)**
+- 🔭 Currently working on **[Cuisine-Allergo](https://github.com/AmuuLakh/Cuisine-Allergo.git), [calibrated_explanations](https://github.com/AmuuLakh/calibrated_explanations.git) & [CodeEval](https://github.com/AmuuLakh/CodeEval.git)**
 - 👨‍💻 Explore my projects on my **[Portfolio](https://amuulakh.github.io/amishaalakhani_portfolio/)**
 - 🌱 Passionate about **Data Analytics, Artificial Intelligence, and building meaningful projects**
 - 📫 Reach me at **amishaalakhani@gmail.com**
